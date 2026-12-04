@@ -18,6 +18,22 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
+## Sample User Accounts
+
+Seed the database before signing in with one of these sample accounts:
+
+```bash
+node scripts/seed-all.js
+```
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Admin | `admin@hostelfix.com` | `admin123` |
+| Warden | `warden@hostelfix.com` | `password123` |
+| Student | `student@hostelfix.com` | `password123` |
+| Technician (Electrical) | `electrician@hostelfix.com` | `password123` |
+| Technician (Plumbing) | `plumber@hostelfix.com` | `password123` |
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
